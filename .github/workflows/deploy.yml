@@ -11,4 +11,4 @@ jobs:
         host: ${{secrets.EC2_HOST}}        
         username: ${{secrets.EC2_USER}}
         key: ${{secrets.EC2_KEY}}
-        script: cd ~/task-notes && git pull origin main && bash deploy.sh
+        script: cd ~/proje/deployment-learning && bash deploy.sh
